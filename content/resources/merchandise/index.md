@@ -1,6 +1,5 @@
 ---
 date: '2025-11-19T00:00:00-05:00'
-title: Merchandise 2025/2026 Season
 ---
 
 # Official Team Merchandise
