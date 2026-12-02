@@ -36,6 +36,6 @@ These options provide team members, alumni and supporters some alternatives to t
 | CP82          | Navy    | {{< figure width=400px src="baseball-hat.png" >}}    | [Port Authority® Brushed Twill Cap](https://marketing.sanmar.com/cs/CatalogBrowser?todo=ss&productId=CP82) | $16 |
 | STC28             | Navy / White | {{< figure width=400px src="pom-pom.png" >}}    | [Sport-Tek Stripe Pom Pom Beanie](https://www.sporttekusa.com/p/6960_TrNvWhite) | $15 |
 | EB912         | Navy    | {{< figure width=400px src="backpack.png" >}}        | [Eddie Bauer Adventurer Backpack](https://www.sanmar.com/p/60598_RiverBlNv) | $67 |
-| DT6100            | Oatmeal Heather | {{< figure width=400px src="alumni.png" >}}  | [District V.I.T. Fleece Hoodie](https://districtclothing.com/p/10641_OatHthr) - "ALUMNI" | $40 |
+
 
 
